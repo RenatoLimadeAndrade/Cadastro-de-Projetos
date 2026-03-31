@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+	box-sizing: border-box;
+	margin: 0;
+}
+
+.container{
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-image: linear-gradient(45deg, #0f2027, #203a43, #2c5364);
+}
+
+.caixa{
+	font-family: "Caprasimo", serif;
+	color: white;
+	box-shadow: 0 0 20px #00ced1;
+	border: 2px solid white;
+	border-radius: 10px;
+	width: 400px;
+	height: 190px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background: #111;
+}
+
+table td{
+	padding: 6px 2px;
+}
+
+table td input{
+	border: 0;
+}
+
+.distancia{
+	margin-top: 16px;
+}
+
+.tamanho{
+	width: 200px;
+}
+
+.botao{
+	margin-top: 12px;
+	width: 80px;
+	text-align: center;
+	border-radius: 5px;
+	background: white;
+}
+
+.botao:hover{
+	background: black;
+	color: white;
+	border-left: 1px solid white;
+	border-bottom: 1px solid white;
+}

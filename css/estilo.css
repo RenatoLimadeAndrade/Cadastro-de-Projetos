@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Caprasimo&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+	box-sizing: border-box;
+}
+
+body{
+	margin: 0;
+	font-family: 'Roboto', sans-serif;
+}
+
+.nav-bar{
+	background-image: linear-gradient(#808080, #F0F8FF);
+	height: 90px;
+	width: 100%;
+	position: fixed;
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+	justify-content: center;
+}
+
+.logo{
+	flex: 45%;
+	margin-left: 5%;
+	padding-left: 20px;
+}
+
+.logo h1{
+	font-family: "Caprasimo", serif;
+	color: #080a4f;
+	text-shadow: 0 0 15px blue;
+}
+
+.menu{
+	flex: 43%;
+	margin-right: 5%;
+	margin-left: 2%;
+	text-align: right;
+	display: flex;
+	list-style: none;
+	justify-content: space-evenly;
+	padding: 20px;
+}
+
+.menu li{
+	flex-direction: row;
+}
+
+.menu li a{
+	text-decoration: none;
+	color: #080a4f;
+	font-weight: bold;
+	padding-right: 3px;
+}
+
+.menu li a:hover{
+	color: #ff2978;
+	border-top: 2px solid #180f4a;
+}
+
+footer{
+	margin-top: 100px;
+	height: 170px;
+	background-image: linear-gradient(#F0F8FF, #808080);
+	text-align: center;
+	width: 100%;
+}
+
+.logo-rodape{
+	padding: 10px;
+	color: #080a4f;
+}
+
+.container{
+	margin-top: 100px;
+	padding: 0 50px;
+}
